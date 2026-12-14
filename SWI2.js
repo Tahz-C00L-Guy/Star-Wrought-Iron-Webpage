@@ -75,16 +75,15 @@
 // ----------------------------------------------------------------
 // Every project needs a `category` field — it's what the filter
 // buttons on gallery.html use to decide which projects to show.
-// It must be spelled EXACTLY as one of these five (copy/paste one
+// It must be spelled EXACTLY as one of these categories (copy/paste one
 // of these lines rather than retyping it, so nothing is misspelled):
 //
-//   "Stairs & Railings"
+//   "Stairs"
+//   "Railings"
 //   "Gates & Entrances"
-//   "Doors & Screens"
-//   "Furniture & Décor"
 //   "Custom / Other"
 //
-// These five are also the CATEGORIES list a few lines below, and
+// These four are also the CATEGORIES list a few lines below, and
 // they must match the filter buttons on gallery.html word-for-word.
 // If you ever want to rename a category, add a new one, or remove
 // one, you need to change it in BOTH places:
@@ -187,10 +186,9 @@
 // editing this list.
 // ================================================================
 const CATEGORIES = [
-  'Stairs & Railings',
+  'Stairs',
+  'Railings',
   'Gates & Entrances',
-  'Doors & Screens',
-  'Furniture & Décor',
   'Custom / Other'
 ];
 const DEFAULT_CATEGORY = 'Custom / Other'; // used if a project has no `category` at all
@@ -201,63 +199,51 @@ const DEFAULT_CATEGORY = 'Custom / Other'; // used if a project has no `category
 // ================================================================
 const projects = [
   {
-    title: "Emirates Hills Villa — Grand Entrance Gate",
+    title: "Emirates Hills Villa — balcony railing",
     subtitle: "Luxury Residential · Dubai",
-    category: "Gates & Entrances",
+    category: "Railings",
     desc: "A twin-leaf driveway gate forged for a private Emirates Hills estate, built around a scrolled centrepiece and hand-riveted collars. Solid steel box sections carry the structural load while the ornamental scrollwork was shaped cold, piece by piece, to keep the lines crisp. Finished in a bronze-black powder coat with a hand-rubbed copper highlight to match the villa\u2019s façade ironwork.",
     images: [
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481368/Screenshot_2026-06-26_172522_ala4yd.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481366/Screenshot_2026-06-26_172454_xzwh8v.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481366/Screenshot_2026-06-26_172404_qt6tw4.png"
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481366/Screenshot_2026-06-26_172454_xzwh8v.png"
     ]
   },
   {
     title: "Spiral Staircase & Railing System",
-    subtitle: "Commercial Tower · Abu Dhabi",
-    category: "Stairs & Railings",
+    subtitle: "Custom / Other · Commercial Tower",
+    category: "Custom / Other",
     desc: "A full-height spiral staircase and balustrade system installed in a commercial tower lobby in Abu Dhabi. Engineered for daily foot traffic, the stringer and treads are welded from structural steel with a continuous handrail rolled in one piece for a seamless finish. Balusters were laser-cut to a simplified scrollwork pattern to echo the brand\u2019s heritage motifs without overwhelming the modern interior.",
     images: [
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481366/Screenshot_2026-06-26_172431_sv1wrf.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481365/Screenshot_2026-06-26_172318_v09gru.png",
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481365/Screenshot_2026-06-26_172349_vako9o.png"
     ]
   },
   {
     title: "Bespoke Iron Chandelier Collection",
-    subtitle: "Interior Décor · Sharjah",
-    category: "Furniture & Décor",
+    subtitle: "Custom / Other · Interior Décor",
+    category: "Custom / Other",
     desc: "A collection of custom chandeliers for a Sharjah interior fit-out, combining wrought-iron frames with cast detailing at the arms and finials. Each fixture was designed to the client\u2019s ceiling height and room proportions, hand-forged in-house, then hand-wired and fitted on site. Delivered as a matched set across the majlis and dining hall for a consistent, layered lighting scheme.",
     images: [
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481365/Screenshot_2026-06-26_172258_ykj2zr.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171612_novzmk.png",
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_172240_nqinly.png"
     ]
   },
   {
     title: "Mashrabiya Screen — Heritage Villa",
-    subtitle: "Restoration · Old Dubai",
-    category: "Doors & Screens",
+    subtitle: "Ultra-Luxury · Umm Al Quwain",
+    category: "Gates & Entrances",
     desc: "Restoration of an original Mashrabiya-style screen on a heritage villa in Old Dubai. The brief called for preserving the existing geometric lattice pattern while replacing corroded sections and reinforcing the frame for long-term durability. Panels were removed, cleaned back to bare metal, repaired, and re-hung with a protective coating matched to the original patina.",
     images: [
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171636_ua179j.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_172141_bsrojb.png",
-      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171908_2_ruhxod.png"
-    ]
-  },
-  {
-    title: "Palace Perimeter Fencing — Custom Commission",
-    subtitle: "Ultra-Luxury · Umm Al Quwain",
-    category: "Custom / Other",
-    desc: "A large-scale perimeter fencing commission for a private estate in Umm Al Quwain, spanning several hundred metres of boundary line. Cast aluminum post caps and CNC-cut infill panels were paired with a wrought-iron top rail to balance longevity in the coastal climate with the client\u2019s request for a traditional silhouette. Installed in phases alongside the estate\u2019s main gate.",
-    images: [
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171908_2_ruhxod.png",
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481365/Screenshot_2026-06-26_172258_ykj2zr.png",
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171612_novzmk.png",
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171908_drn5lm.png",
       "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_171553_iztnsw.png"
     ]
   },
   {
     title: "Black & Gold Scrollwork Staircase",
-    subtitle: "Stairs & Railings · Luxury Villa",
-    category: "Stairs & Railings",
+    subtitle: "Railings · Luxury Villa",
+    category: "Railings",
     desc: "A grand staircase for a private villa, forged in matte black steel with hand-applied gold scrollwork tracing the balustrade from base to landing. Classic acanthus and scroll motifs were shaped individually and riveted into a continuous rail, giving the piece the weight and presence of a palace commission while staying true to the villa's interior palette.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058701/WhatsApp_Image_2026-09-15_at_3.57.18_PM_3_elx1g7.jpg",
@@ -273,30 +259,30 @@ const projects = [
   },
   {
     title: "Gold Floral Rose Railing",
-    subtitle: "Stairs & Railings · Palace-Style Interior",
-    category: "Stairs & Railings",
+    subtitle: "Railings · Palace-Style Interior",
+    category: "Railings",
     desc: "A palace-style balustrade built around a repeating rose-and-vine motif, hand-forged in gold-finished steel. Each floral panel was shaped and assembled separately before being fitted to a continuous rail, giving the staircase an ornate, heirloom character suited to formal reception spaces.",
     images: [
-      "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058720/WhatsApp_Image_2026-09-15_at_3.56.49_PM_m2mbga.jpg",
-      "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058721/WhatsApp_Image_2026-09-15_at_3.56.48_PM_3_zvbb2a.jpg",
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481368/Screenshot_2026-06-26_172522_ala4yd.png",
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058723/WhatsApp_Image_2026-09-15_at_3.56.48_PM_gtotut.jpg",
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058728/WhatsApp_Image_2026-09-15_at_3.56.46_PM_nuvlbr.jpg"
     ]
   },
   {
     title: "Modern Industrial Steel Staircase",
-    subtitle: "Stairs & Railings · Under Construction",
-    category: "Stairs & Railings",
+    subtitle: "Stairs · Under Construction",
+    category: "Stairs",
     desc: "A clean-lined industrial staircase currently in fabrication, built from raw structural steel with minimal ornamentation. Straight stringers and simple vertical balusters give a contemporary, functional profile suited to modern interiors and commercial spaces.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058728/WhatsApp_Image_2026-09-15_at_3.56.45_PM_pv5nzu.jpg",
-      "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058730/WhatsApp_Image_2026-09-15_at_3.56.44_PM_ox7dlq.jpg"
+      "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058730/WhatsApp_Image_2026-09-15_at_3.56.44_PM_ox7dlq.jpg",
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481366/Screenshot_2026-06-26_172404_qt6tw4.png"
     ]
   },
   {
     title: "Balcony Railing Installation",
-    subtitle: "Stairs & Railings · On-Site Fit-Out",
-    category: "Stairs & Railings",
+    subtitle: "Railings · On-Site Fit-Out",
+    category: "Railings",
     desc: "An on-site balcony railing installation, fabricated to precise measurements and fitted to secure structural anchors for long-term durability and everyday safety.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058719/WhatsApp_Image_2026-09-15_at_3.56.51_PM_2_fyxjew.jpg"
@@ -304,8 +290,8 @@ const projects = [
   },
   {
     title: "Peacock Motif Glass Entrance Doors",
-    subtitle: "Doors & Screens · Ornamental Entrance",
-    category: "Doors & Screens",
+    subtitle: "Gates & Entrances · Ornamental Entrance",
+    category: "Gates & Entrances",
     desc: "A pair of glass-panel entrance doors framed in wrought iron, featuring a hand-forged peacock and bird motif worked into the upper panels. The ironwork combines fine scrollwork with figurative detailing, giving the entrance a distinctive, one-of-a-kind focal point.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058689/WhatsApp_Image_2026-09-15_at_3.57.22_PM_3_tqykwb.jpg",
@@ -314,8 +300,8 @@ const projects = [
   },
   {
     title: "Red & Mint Eagle Motif Double Doors",
-    subtitle: "Doors & Screens · Workshop Piece",
-    category: "Doors & Screens",
+    subtitle: "Gates & Entrances · Workshop Piece",
+    category: "Gates & Entrances",
     desc: "A bold double-door commission finished in red and mint with a hand-forged eagle centrepiece, photographed in the workshop ahead of installation. The colour treatment and figurative ironwork make this a striking statement entrance.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058690/WhatsApp_Image_2026-09-15_at_3.57.20_PM_2_gixrxf.jpg"
@@ -323,8 +309,8 @@ const projects = [
   },
   {
     title: "Elegant Arched Double Doors",
-    subtitle: "Doors & Screens · Design Reference",
-    category: "Doors & Screens",
+    subtitle: "Gates & Entrances · Design Reference",
+    category: "Gates & Entrances",
     desc: "A design reference for an elegant arched double-door entrance, showcasing the proportions and detailing used as a starting point for custom client commissions in this style.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058691/WhatsApp_Image_2026-09-15_at_3.57.20_PM_1_vo4g7f.jpg"
@@ -332,8 +318,8 @@ const projects = [
   },
   {
     title: "Luxury Villa Entrance — Ornate Metal Doors",
-    subtitle: "Doors & Screens · Luxury Residential",
-    category: "Doors & Screens",
+    subtitle: "Gates & Entrances · Luxury Residential",
+    category: "Gates & Entrances",
     desc: "A grand villa entrance featuring ornate wrought-iron doors set within a matching frame, combining scrollwork detailing with a substantial, formal silhouette suited to a statement front entrance.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058693/WhatsApp_Image_2026-09-15_at_3.57.20_PM_rd83nb.jpg",
@@ -342,8 +328,8 @@ const projects = [
   },
   {
     title: "Violin-Shaped Wrought Iron Stands",
-    subtitle: "Furniture & Décor · Room Dividers",
-    category: "Furniture & Décor",
+    subtitle: "Custom / Other · Room Dividers",
+    category: "Custom / Other",
     desc: "A pair of decorative wrought-iron stands shaped like violins, designed to double as freestanding room dividers or display pieces. Each silhouette was hand-shaped and welded for a fluid, sculptural outline.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058689/WhatsApp_Image_2026-09-15_at_3.57.22_PM_2_xwka67.jpg",
@@ -352,8 +338,8 @@ const projects = [
   },
   {
     title: "Gold Rose Chandelier",
-    subtitle: "Furniture & Décor · Palace Interior",
-    category: "Furniture & Décor",
+    subtitle: "Custom / Other · Palace Interior",
+    category: "Custom / Other",
     desc: "A statement chandelier forged with a repeating gold rose motif, designed for a palace-style interior. Hand-shaped floral arms radiate from a central frame, hand-wired and fitted to match the room's formal, ornamental character.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058723/WhatsApp_Image_2026-09-15_at_3.56.48_PM_1_bt0q0g.jpg",
@@ -393,8 +379,8 @@ const projects = [
   },
   {
     title: "Palais de Danse — Entrance Canopy",
-    subtitle: "Custom / Other · Event Installation",
-    category: "Custom / Other",
+    subtitle: "Entrances · Event Installation",
+    category: "Gates & Entrances",
     desc: "A hand-forged entrance canopy built for the Palais de Danse, framing the venue's main entrance with ornamental ironwork that sets the tone for the space beyond.",
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058701/WhatsApp_Image_2026-09-15_at_3.57.21_PM_4_hte3wj.jpg"
@@ -419,6 +405,15 @@ const projects = [
     images: [
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058729/WhatsApp_Image_2026-09-15_at_3.56.44_PM_1_b0n5tu.jpg",
       "https://res.cloudinary.com/dt8tx4kz1/image/upload/v1790058730/WhatsApp_Image_2026-09-15_at_3.56.44_PM_1_nmf7fh.jpg"
+    ]
+  },
+  {
+    title: "Mashrabiya Screen — Heritage Villa",
+    subtitle: "Railings · Restoration",
+    category: "Railings",
+    desc: "Restoration of an original Mashrabiya-style screen on a heritage villa in Old Dubai. The brief called for preserving the existing geometric lattice pattern while replacing corroded sections and reinforcing the frame for long-term durability. Panels were removed, cleaned back to bare metal, repaired, and re-hung with a protective coating matched to the original patina.",
+    images: [
+      "https://res.cloudinary.com/detapf5a7/image/upload/v1782481364/Screenshot_2026-06-26_172141_bsrojb.png"
     ]
   }
   // Add more projects here — copy the template from the guide above
