@@ -41,7 +41,7 @@
 //   {
 //     title: "Your Project Title",
 //     subtitle: "Category · Location",
-//     category: "Stairs & Railings",
+//     category: "Stairs",
 //     desc: "A paragraph describing the project — what it was, " +
 //           "who it was for, what makes it interesting. This text " +
 //           "shows in the lightbox when someone clicks a photo.",
